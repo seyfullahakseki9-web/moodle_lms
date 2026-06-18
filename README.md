@@ -1,4 +1,3 @@
-# moodle_lms
 # 🎓 Yüksek Erişilebilir (HA) Uzaktan Eğitim Altyapısı
 
 Binlerce öğrenciye aynı anda hizmet verebilmek için tasarlanmış, **Yüksek Erişilebilirlik (HA)** ve **Ölçeklenebilirlik** prensiplerine dayalı kapsamlı bir Moodle altyapısının kurulumu rehberidir.
